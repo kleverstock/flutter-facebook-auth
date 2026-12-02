@@ -16,7 +16,7 @@ dependencies:
     git:
       url: https://github.com/kleverstock/flutter-facebook-auth.git
       path: facebook_auth_platform_interface
-      ref: master
+      ref: upstream/rebase-latest-master-2
   # flutter_facebook_auth_platform_interface:
   #   path: ../facebook_auth_platform_interface
     
@@ -24,7 +24,7 @@ dependencies:
     git:
       url: https://github.com/kleverstock/flutter-facebook-auth.git
       path: facebook_auth_web
-      ref: master
+      ref: upstream/rebase-latest-master-2
   # flutter_facebook_auth_web:
   #   path: ../facebook_auth_web
 
@@ -32,7 +32,7 @@ dependencies:
     git:
       url: https://github.com/kleverstock/flutter-facebook-auth.git
       path: facebook_auth_desktop
-      ref: master
+      ref: upstream/rebase-latest-master-2
   # facebook_auth_desktop:
   #   path: ../facebook_auth_desktop
   
@@ -53,8 +53,6 @@ flutter:
       web:
         default_package: flutter_facebook_auth_web
       macos:
-        default_package: facebook_auth_desktop
-      windows:
         default_package: facebook_auth_desktop
 
 
